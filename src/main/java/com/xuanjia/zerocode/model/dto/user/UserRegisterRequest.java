@@ -1,4 +1,4 @@
-package com.xuanjia.zerocode.model.dto.user.request;
+package com.xuanjia.zerocode.model.dto.user;
 
 import lombok.Data;
 

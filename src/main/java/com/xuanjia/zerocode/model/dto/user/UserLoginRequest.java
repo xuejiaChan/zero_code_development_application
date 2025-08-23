@@ -1,4 +1,4 @@
-package com.xuanjia.zerocode.model.dto.user.request;
+package com.xuanjia.zerocode.model.dto.user;
 
 import lombok.Data;
 
@@ -10,6 +10,11 @@ import java.io.Serializable;
  */
 @Data
 public class UserLoginRequest implements Serializable {
+    /**
+     * ID
+     */
+    private Long id;
+
     /**
      * 账号
      */

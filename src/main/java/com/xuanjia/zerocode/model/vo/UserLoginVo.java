@@ -1,4 +1,4 @@
-package com.xuanjia.zerocode.module.vo;
+package com.xuanjia.zerocode.model.vo;
 
 import lombok.Data;
 

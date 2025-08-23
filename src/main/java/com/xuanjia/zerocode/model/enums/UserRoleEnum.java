@@ -1,4 +1,4 @@
-package com.xuanjia.zerocode.module.enums;
+package com.xuanjia.zerocode.model.enums;
 
 
 import cn.hutool.core.util.ObjUtil;
